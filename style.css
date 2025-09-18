@@ -1,0 +1,157 @@
+/*=============== GOOGLE FONTS ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Montserrat&display=swap");
+
+:root {
+  --background-color: #eeeeee;
+  --accent-color: #222;
+}
+
+* {
+  transition: all 1s ease-in-out;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+h1 {
+  font-size: 3vw;
+  white-space: nowrap;
+  margin: 1rem 10%;
+}
+
+.split.left h1 {
+  color: #fff;
+}
+
+.split.right h1 {
+  color: var(--accent-color);
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  width: 10rem;
+  padding: 1rem;
+  margin: 1rem 10%;
+  text-transform: uppercase;
+  border: 2px solid;
+  transition: 0.1s linear;
+}
+
+.split.right .btn {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.split.left .btn {
+  color: #fff;
+  border-color: #fff;
+}
+
+.btn:hover {
+  scale: 1.05;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: var(--accent-color);
+}
+
+.split {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.split.left {
+  left: 0;
+  background: var(--accent-color);
+  background-image: url("https://gmedia.playstation.com/is/image/SIEPDC/dualsense-controller-product-thumbnail-03-en-29may23?$1600px--t$");
+  filter: hue-rotate(50deg) saturate(50%);
+  background-repeat: no-repeat;
+  background-size: 1120.3px;
+  background-attachment: fixed;
+  background-position: 50% calc(50% + 23.2px);
+  align-items: flex-start;
+}
+
+.split.right {
+  right: 0;
+  background: #eee;
+  background-image: url("https://assets.xboxservices.com/assets/fa/b8/fab86afd-63d6-45a9-862f-798e5e45cda2.jpg?n=111101_Gallery-0_4_1350x759.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: 50% 50%;
+  background-size: 845px;
+  filter: hue-rotate(210deg) saturate(50%) contrast(130%);
+  align-items: flex-end;
+}
+
+.hover-left .left {
+  width: 70%;
+}
+
+.hover-left .right {
+  width: 30%;
+}
+
+.hover-right .left {
+  width: 30%;
+}
+
+.hover-right .right {
+  width: 70%;
+}
+
+@media screen and (max-width: 1350px) {
+  .split.left {
+    background-position: 50% calc(50% + 15px);
+    background-size: 650px;
+  }
+
+  .split.right {
+    background-position: 50% 50%;
+    background-size: 370px;
+  }
+
+  .btn {
+    padding: 0.5rem;
+    width: 7rem;
+    border-width: 1px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  h1 {
+    font-size: 5vw;
+  }
+
+  .split {
+    padding-top: 10%;
+  }
+
+  .split.left {
+    justify-content: flex-start;
+    align-items: flex-end;
+    background-position: 50% calc(50% + 90px);
+  }
+
+  .split.right {
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-position: 50% calc(50% + 78px);
+    background-size: 370px;
+  }
+}
